@@ -106,6 +106,19 @@
     grantTo: ['lukas']
   });
 
+  // Deutsch-Bobins (Deutsch Klasse 6: Sachtexte & Diagramme erschließen) — in this repo, like Geo.
+  R.register({
+    id: 'deutsch',
+    title: 'Deutsch-Bobins',
+    subject: 'Deutsch',
+    icon: '📖',
+    color: '#9C3A22',
+    path: 'apps/deutsch/index.html',
+    storagePrefix: 'rb-deutsch:',
+    bridge: 'RBDeutsch',
+    grantTo: ['lukas']
+  });
+
   // Starter for new apps. Hidden from children; open apps/_template/?child=lukas to try it.
   R.register({
     id: 'template',
