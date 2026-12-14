@@ -119,6 +119,19 @@
     grantTo: ['lukas']
   });
 
+  // Mathe-Bobins (Mathe Klasse 4: malnehmen, teilen, Geodreieck, spiegeln, Umfang & Fläche) — in this repo, like Geo.
+  R.register({
+    id: 'mathe',
+    title: 'Mathe-Bobins',
+    subject: 'Mathe',
+    icon: '🧮',
+    color: '#C9772B',
+    path: 'apps/mathe/index.html',
+    storagePrefix: 'rb-mathe:',
+    bridge: 'RBMathe',
+    grantTo: ['alex']
+  });
+
   // Starter for new apps. Hidden from children; open apps/_template/?child=lukas to try it.
   R.register({
     id: 'template',
